@@ -18,6 +18,7 @@ const allowedOrigins = [
   "http://127.0.0.1:5173",
   "http://127.0.0.1:5174",
   "http://127.0.0.1:5175",
+  "https://electro-using-docker-6m25ofxq4-misty-sonis-projects.vercel.app"
 ];
 
 // Middleware
