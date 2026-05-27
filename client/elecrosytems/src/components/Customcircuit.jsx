@@ -14,7 +14,7 @@ import Mysystem from "./Mysystem.jsx";
 
 export default function CustomSystemsPage() {
   // Sample product catalogs (you can extend or fetch from backend)
-  const API_URL = "http://localhost:5001";
+  const API_URL = import.meta.env.VITE_API_URL;
   const location = useLocation();
   
   const solarCatalog = [

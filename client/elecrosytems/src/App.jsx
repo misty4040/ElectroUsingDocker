@@ -8,7 +8,7 @@ import Login from './components/Login';
 import Customcircuit from './components/Customcircuit'
 import Community from './components/Community.jsx';
 import Cookies from "js-cookie"
-const API_URL = "http://localhost:5001";
+const API_URL = import.meta.env.VITE_API_URL;
 import './App.css'
 
 
@@ -17,14 +17,17 @@ import './App.css'
 function App() {
   
   const [token, setToken] = useState(localStorage.getItem("token") || "");
-  const [profile,setProfile] = useState("")
+  const [profile,setProfile] = useState(null)
 
   
   
 
   useEffect(() => {
   console.log("profile:",profile);
-  if (!token) return; // no token → skip
+  if (!token) {
+    setProfile(null);
+    return; // no token → skip
+  }
 
   const getProfile = async () => {
     try {
@@ -70,10 +73,10 @@ function App() {
           <div className="ml-auto p-2 
                           bg-linear-to-r from-[#6AA8FF] to-[#7B3DE3] 
                           text-white flex items-center justify-center">
-            {profile.username}
+            {profile?.username || "Loading..."}
           </div>
 )}
-        <img src='src/assets/image/Untitled.png'  className={`h-[100px] ${token? "ml-4": "ml-auto" }  w-fit`}/>
+        <img src="/Untitled.png"  className={`h-[100px] ${token? "ml-4": "ml-auto" }  w-fit`}/>
         
     </nav>
     

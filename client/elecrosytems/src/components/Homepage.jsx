@@ -137,7 +137,7 @@ useEffect(() => {
     <div className='cards z-10 flex row justify-center gap-[30px] items-center mt-[100px] '>
 
 
-      <div className='c1 w-1/5 h-[550px] mt-[100px] px-4 bg-white/40 backdrop-blur-2xl shadow-2xl'><img src="src/assets/image/battry.png" alt="" className='ml-[15%]' />
+      <div className='c1 w-1/5 h-[550px] mt-[100px] px-4 bg-white/40 backdrop-blur-2xl shadow-2xl'><img src="/battry.png" alt="" className='ml-[15%]' />
              <h1 className='hero text-[20px] mx-auto'>
               Learn about modern energy storage solutions
              </h1>
@@ -147,7 +147,7 @@ useEffect(() => {
       
       <span className="h-[400px] bg-black w-[10px]"></span>
 
-      <div className='c2 w-1/5 h-[550px] px-4 mt-[500px] bg-white/40 backdrop-blur-2xl shadow-2xl '> <img src="src/assets/image/plant.png" alt="" className='' />
+      <div className='c2 w-1/5 h-[550px] px-4 mt-[500px] bg-white/40 backdrop-blur-2xl shadow-2xl '> <img src="/plant.png" alt="" className='' />
             <h1 className='hero text-[20px] mx-auto'>
               Learn how using renewable options help saving environment
              </h1>
@@ -156,7 +156,7 @@ useEffect(() => {
 
       <span className="h-[400px] bg-black w-[10px]"></span>
 
-      <div className='c3 w-1/5 h-[550px] px-4 mt-[1000px] bg-white/40 backdrop-blur-2xl shadow-2xl '><img src="src/assets/image/house.png" alt="" className='' />
+      <div className='c3 w-1/5 h-[550px] px-4 mt-[1000px] bg-white/40 backdrop-blur-2xl shadow-2xl '><img src="/house.png" alt="" className='' />
           <h1 className='hero text-[20px] mx-auto'>
               Learn how you can switch to Renewable and Go of Grid
              </h1>
@@ -170,17 +170,17 @@ useEffect(() => {
   <div className='hr2 z-35 bg-black h-[450px] text-white shadow-2xl flex row justify-center overflow-hidden items-center mt-[100px] w-6/10 mx-auto hover:w-7/10 hover:h-[500px] duration-900'>
     <h1 className='hero text-[60px] absolute text-center w-full font-bold'>CHOOSE AMONG 300+ BRANDS</h1>
     <div className='w-[3700px] h-full flex justify-end items-center gap-4 duration-15000 translate-x-320 hover:-translate-x-280 '>
-        <div className='productcard ml-[1000px]'><img src="src/assets/image/vestas.png" alt="" /></div>
+        <div className='productcard ml-[1000px]'><img src="/vestas.png" alt="" /></div>
 
-        <div className='productcard'><img src="src/assets/image/triana.png" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/ja.png" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/minyang.jpg" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/Adobe Express - file.png" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/siemens.jpg" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/DMEG.png" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/akio.png" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/Longi.png" alt="" /></div>
-        <div className='productcard'><img src="src/assets/image/Download.png" alt="" /></div>
+        <div className='productcard'><img src="/triana.png" alt="" /></div>
+        <div className='productcard'><img src="/ja.png" alt="" /></div>
+        <div className='productcard'><img src="/minyang.jpg" alt="" /></div>
+        <div className='productcard'><img src="/Adobe Express - file.png" alt="" /></div>
+        <div className='productcard'><img src="/siemens.jpg" alt="" /></div>
+        <div className='productcard'><img src="/DMEG.png" alt="" /></div>
+        <div className='productcard'><img src="/akio.png" alt="" /></div>
+        <div className='productcard'><img src="/Longi.png" alt="" /></div>
+        <div className='productcard'><img src="/download.png" alt="" /></div>
       
         
     
@@ -192,7 +192,7 @@ useEffect(() => {
     <div className=' flex flex-row justify-between items-center mt-[150px] mb-[150px] w-7/10 mx-auto'>
         <div className='hero text-[40px] my-[100px] w-5/10 mx-auto'>SEE WHAT COMMUNITY HAS TO OFFER <br/> <NavLink to="/Community" className="view-details-btn text-[15px]">Go to Community Page</NavLink></div>
       
-        <div className="h-[500px] w-[500px] bg-contain border-white/60 border-40px shadow-2xl bg-no-repeat bg-[url('src/assets/image/Gemini_Generated_Image_ks59lkks59lkks59.png')] "></div>
+        <div className="h-[500px] w-[500px] bg-contain border-white/60 border-40px shadow-2xl bg-no-repeat bg-[url('/Gemini_Generated_Image_ks59lkks59lkks59.png')] "></div>
             
     </div>
 

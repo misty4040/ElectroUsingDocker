@@ -16,7 +16,7 @@ export default function Community() {
   const fetchAllSystems = async () => {
     try {
       setLoading(true);
-      const response = await fetch("http://localhost:5001/payload/all");
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/payload/all`);
       const data = await response.json();
       
       if (data.systems) {

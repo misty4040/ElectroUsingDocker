@@ -137,9 +137,15 @@ const Login = ({ token,setToken, setProfile,profile }) => {
       <div className="flex flex-col gap-4">
         <div className="mt-6 bg-white/50 p-4 rounded-md shadow-md border border-white/40">
         <h2 className="text-xl font-semibold mb-2">User Profile</h2>
-        <p className="text-black/80">Username: {profile.username}</p>
-        {profile.email && <p className="text-black/80">Email: {profile.email}</p>}
-        <p className="text-black/80">User ID: {profile._id}</p>
+        {profile ? (
+          <>
+            <p className="text-black/80">Username: {profile.username}</p>
+            {profile.email && <p className="text-black/80">Email: {profile.email}</p>}
+            <p className="text-black/80">User ID: {profile._id}</p>
+          </>
+        ) : (
+          <p className="text-black/80">Loading profile...</p>
+        )}
       </div>
 
         <NavLink to={"/"}

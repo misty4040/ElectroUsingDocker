@@ -78,7 +78,7 @@ export default function RenewableInfoPage() {
           
             
           </div>
-          <img src="src/assets/image/Gemini_Generated_Image_39qvjf39qvjf39qv.png" className="w-4/10 border-40 border-white/60 shadow-2xl" alt="" />
+          <img src="/Gemini_Generated_Image_39qvjf39qvjf39qv.png" className="w-4/10 border-40 border-white/60 shadow-2xl" alt="" />
           
           </section>
 
@@ -152,7 +152,7 @@ export default function RenewableInfoPage() {
             </NavLink>
 
           </div>
-          <img src="src/assets/image/untitled33-removebg-preview.png" alt="" />
+          <img src="/Untitled33-removebg-preview.png" alt="" />
         </section>
 
           
